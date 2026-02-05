@@ -1,0 +1,126 @@
+.todo-container {
+  width: 400px;
+  background: #c9ab7e;
+  margin: 60px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0);
+}
+
+.todo-container h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 5px;
+}
+
+.date-time {
+  text-align: center;
+  font-size: 18px;
+  color: #d527af;
+  margin-bottom: 20px;
+}
+
+.form form {
+  display: flex;
+  gap: 20px;
+}
+
+ .todo-input {
+  flex: 1;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #10090b;
+  outline: none;
+} 
+
+.todo-input:focus {
+  border-color: #41d21c;
+}
+
+.todo-btn {
+  background: #3a18cf;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.todo-btn:hover {
+  background: #525886;
+} 
+
+.myUnOrdList ul {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.todo-item {
+  display: flex;
+  font-size: medium;
+  align-items: center;
+  justify-content: space-between;
+  background:white;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.todo-item span {
+  flex: 1;
+  color:black;
+}
+
+.check-btn,
+.delete-btn,
+.edit-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-left: 6px;
+  font-size: 18px;
+}
+
+.check-btn {
+  color: green;
+}
+
+
+
+.delete-btn {
+  color: red;
+}
+
+.edit-btn {
+  color: #667eea;
+}
+
+.check-btn:hover,
+.delete-btn:hover,
+.edit-btn:hover {
+  transform: scale(1.1);
+}
+
+.checkList{
+  text-decoration: line-through;
+
+}
+
+.notCheckList{
+  text-decoration: none;
+
+}
+.clear-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #18b664;
+}
